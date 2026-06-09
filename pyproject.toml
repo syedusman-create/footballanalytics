@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "football-analysis"
+version = "0.2.0"
+description = "Football video detection, tracking, and movement analysis"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy==1.26.4",
+    "opencv-python==4.8.1.78",
+    "pandas==2.2.1",
+    "scikit-learn==1.8.0",
+    "supervision==0.28.0",
+    "ultralytics==8.4.46",
+]
+
+[project.scripts]
+football-analysis = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.setuptools.packages.find]
+include = ["football_analysis*"]

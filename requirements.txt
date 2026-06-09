@@ -1,0 +1,7 @@
+
+ultralytics==8.4.46
+supervision==0.28.0
+opencv-python==4.8.1.78
+numpy==1.26.4
+pandas==2.2.1
+scikit-learn==1.8.0
